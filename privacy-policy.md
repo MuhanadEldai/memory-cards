@@ -2,11 +2,11 @@ Privacy Policy for Memory Cards
 
 Effective Date: December 3, 2025
 
-This Privacy Policy governs the manner in which [Your Developer Name/Company Name] ("we," "us," or "our") collects, uses, maintains, and discloses information collected from users (each, a "User") of the Attention Games mobile application (the "App").
+This Privacy Policy governs the manner in which we collects, uses, maintains, and discloses information collected from users (each, a "User") of the Memory Cards SDN mobile application.
 
 1. Information Collection and Use
 
-The Attention Games App is designed for casual entertainment and does not directly collect any Personally Identifiable Information (PII) such as names, addresses, or email addresses from its Users.
+The Memory Cards SDN App is designed for casual entertainment and does not directly collect any Personally Identifiable Information (PII) such as names, addresses, or email addresses from its Users.
 
 Non-Personal Information Collection
 
